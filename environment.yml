@@ -1,0 +1,8 @@
+name: FlavoAnalyzer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - biopython=1.87
+  - mdanalysis=2.9
+
